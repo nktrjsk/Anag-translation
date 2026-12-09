@@ -14,6 +14,7 @@ Use these consistently. Entries marked **proposed** still need agreement; change
 | (ne)poslušnost | (dis)obedience | | proposed |
 | vnitřní / vnější svoboda | inner / outer freedom | | proposed |
 | svoboda | freedom | "Liberty" in names and set phrases | proposed |
+| malý stát | minimal state | Established term (Nozick, minarchism); not "small government" | agreed |
 | princip neagrese | non-aggression principle | Established term | proposed |
 | sebevlastnictví | self-ownership | Established term | proposed |
 | spontánní řád | spontaneous order | Established term | proposed |
